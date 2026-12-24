@@ -5,7 +5,7 @@
 [`europe/`](europe/) is a Streamlit app that shows live bike share stations in 22 European cities and estimates demand
 from bikes leaving them. It is separate from the Washington, D.C. analysis below and does not use its models.
 
-[Deploy on Streamlit Community Cloud](https://share.streamlit.io/deploy?repository=vrunm/Bike_Sharing_Demand&branch=main&mainModule=europe/app.py)
+**Live app:** https://vrunm-bike-sharing-demand-europeapp-aq6xgf.streamlit.app/
 
 ```bash
 cd europe
