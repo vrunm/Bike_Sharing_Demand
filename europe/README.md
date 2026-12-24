@@ -1,5 +1,7 @@
 # Europe bike share demand tracker
 
+**Live app:** https://vrunm-bike-sharing-demand-europeapp-aq6xgf.streamlit.app/
+
 A live map and demand estimate for docked bike sharing in 22 European cities. It uses public feeds that need no account.
 
 ## How it works
