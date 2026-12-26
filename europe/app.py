@@ -37,7 +37,7 @@ def try_live(city):
 
 
 def overview(h):
-    with ThreadPoolExecutor(8) as pool:
+    with ThreadPoolExecutor(20) as pool:
         results = dict(zip(CITIES, pool.map(try_live, CITIES)))
     recent = h[h.time > pd.Timestamp.now("UTC") - timedelta(hours=3)] if len(h) else h
     rate = recent.groupby("city")["rate"].mean()

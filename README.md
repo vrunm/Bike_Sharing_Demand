@@ -1,6 +1,6 @@
 # Bike Sharing Demand
 
-Live station availability and demand estimates for docked bike sharing in 22 European cities, with an exploratory
+Live station availability and demand estimates for docked bike sharing in 82 European cities, with an exploratory
 analysis of rentals in Washington, D.C.
 
 **[Open the live app](https://vrunm-bike-sharing-demand-europeapp-aq6xgf.streamlit.app/)**
